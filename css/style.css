@@ -1,0 +1,173 @@
+.gradient-background {
+    background: linear-gradient(
+        300deg, #FFE4EC,
+        #FFD7BA,
+        #FFF0A8
+    );
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  height: 100px;
+  border-radius: 50%;
+}
+#footer{
+    background:#212529;
+    color:white;
+    padding:50px 0;
+}
+
+#footer h2,
+#footer h5{
+    color:white;
+}
+
+#footer p{
+    color:#d1d5db;
+}
+
+#footer a{
+    color:#d1d5db !important;
+    text-decoration:none;
+}
+
+#footer a:hover{
+    color:#ff6b9d !important;
+}
+
+#footer .border-top{
+    border-color:#495057 !important;
+}
+
+.carousel-inner{
+    padding:0 90px;
+}
+
+.testimonial-card{
+    max-width:700px;
+    margin:auto;
+}
+
+.carousel-control-prev,
+.carousel-control-next{
+    width:10%;
+}
+
+.carousel-control-prev span,
+.carousel-control-next span{
+    font-size:55px;
+    color:#444;
+}
+#title{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;   /* Prevents horizontal scrolling */
+}
+.hero-image{
+    width: 100%;
+    max-width: 720px;
+    position: relative;
+    
+    transform: translateY(25px) scale(1.2);
+    transform-origin: center;
+    animation: float 4s ease-in-out infinite;
+}
+.hero-image{
+    filter: drop-shadow(0 25px 35px rgba(0,0,0,.15));
+}
+@media (min-width: 992px) {
+    .hero-image{
+        left: -30px;
+        transform: translateY(25px) scale(1.2);
+    }
+}
+
+@media (max-width: 991px) {
+    .hero-image{
+        left: 0;
+        transform: none;
+        max-width: 90%;
+        margin: 0 auto 20px;
+        display: block;
+    }
+
+    #title{
+        min-height: auto;
+        padding: 20px 0 20px;
+    }
+}
+
+.custom-navbar{
+    background:rgba(255,255,255,.55);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    padding:18px 0;
+
+    transition:.35s;
+}
+
+.navbar-brand{
+    font-size:2rem;
+    font-weight:700;
+    color:#111 !important;
+}
+
+.nav-link{
+    color:#444 !important;
+    font-weight:600;
+    margin:0 12px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ff5c8d !important;
+}
+
+.nav-link.active{
+    color:#ff5c8d !important;
+}
+
+.download-btn{
+    background:white;
+    color:#111;
+    border-radius:40px;
+    font-weight:600;
+    padding:10px 28px;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.download-btn:hover{
+    background:#ff5c8d;
+    color:white;
+    transform:translateY(-2px);
+}
+
+.navbar-toggler{
+    border:none;
+}
+
+body{
+    padding-top:95px;
+}
